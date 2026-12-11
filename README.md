@@ -1,5 +1,16 @@
-# ShoppingList-Project
+# Shopping List (MERN)
 
-A simple website which deals with add, delete and get items along with user login/register.
+> **Archived.** Built in 2020 while learning the MERN stack. Kept for reference and no longer maintained. My current work is on [my profile](https://github.com/QasimJaffry).
 
-Developed using React, Redux for state management, ReactStrap for styling, MongoDB for database, Node and Express for back-end and JWT authentication services for user register and login.
+Add, delete and list shopping items, with user registration and sign-in using JWTs.
+
+**Stack:** React, Redux, Reactstrap, Node.js, Express, MongoDB (Mongoose), JWT
+
+## Run it
+
+```bash
+export MONGO_URI=<mongodb url> JWT_SECRET=<random string>
+npm install && npm run dev
+```
+
+Secrets come from environment variables. Nothing secret is committed.
